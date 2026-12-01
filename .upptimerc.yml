@@ -4,8 +4,8 @@ repo: coolast
 sites:
   - name: Coola Web
     url: https://coola.biz.id
-  - name: Coola API
-    url: https://seneu.coola.biz.id
+#  - name: Coola API
+#    url: https://seneu.coola.biz.id
 
 secrets:
   - NOTIFICATION_TELEGRAM
