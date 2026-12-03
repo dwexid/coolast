@@ -4,17 +4,17 @@
     "url": "https://coola.biz.id",
     "icon": "https://icons.duckduckgo.com/ip3/coola.biz.id.ico",
     "slug": "coola-web",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 892,
-    "timeDay": 1172,
-    "timeWeek": 892,
-    "timeMonth": 892,
-    "timeYear": 892,
+    "time": 685,
+    "timeDay": 61,
+    "timeWeek": 685,
+    "timeMonth": 685,
+    "timeYear": 685,
     "dailyMinutesDown": {}
   }
 ]
