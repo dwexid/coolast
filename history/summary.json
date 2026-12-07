@@ -4,22 +4,23 @@
     "url": "https://coola.biz.id",
     "icon": "https://icons.duckduckgo.com/ip3/coola.biz.id.ico",
     "slug": "coola-web",
-    "status": "down",
-    "uptime": "70.23%",
-    "uptimeDay": "55.02%",
-    "uptimeWeek": "70.23%",
-    "uptimeMonth": "70.23%",
-    "uptimeYear": "70.23%",
-    "time": 482,
-    "timeDay": 415,
-    "timeWeek": 482,
-    "timeMonth": 482,
-    "timeYear": 482,
+    "status": "up",
+    "uptime": "66.30%",
+    "uptimeDay": "34.58%",
+    "uptimeWeek": "66.30%",
+    "uptimeMonth": "66.30%",
+    "uptimeYear": "66.30%",
+    "time": 510,
+    "timeDay": 608,
+    "timeWeek": 510,
+    "timeMonth": 510,
+    "timeYear": 510,
     "dailyMinutesDown": {
       "2026-12-04": 1047,
       "2026-12-03": 121,
       "2026-12-05": 540,
-      "2026-12-06": 532
+      "2026-12-06": 738,
+      "2026-12-07": 240
     }
   }
 ]
